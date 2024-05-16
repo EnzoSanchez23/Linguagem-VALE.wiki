@@ -1,1 +1,1 @@
-Welcome to the Linguagem-VALE wiki!
+Main page, falando da proposta da linguagem e do projeto
