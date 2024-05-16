@@ -1,1 +1,1 @@
-Main page, falando da proposta da linguagem e do projeto
+Main page, falando um geral da linguagem
