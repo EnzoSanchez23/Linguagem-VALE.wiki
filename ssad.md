@@ -1,29 +1,22 @@
-# PRINT
+# SCANF
 Para mostrar algo em VALE+, usa-se desta gramática:
-### MOSTRA ( tiposInput , valorVar )
+### ENTRA ( tiposInput , Id)
 
-**MOSTRA**: Palavra reservada para o executar o comando.
+**ENTRA**: Palavra reservada para o executar o comando.
 
-**tiposInput**: Alguma das Palavras reservadas abaixo dependendo do que deseja mostrar.
-|Palavras Reservadas|O que deseja mostrar|
+**tiposInput**: Alguma das Palavras reservadas abaixo dependendo do que deseja receber.
+|Palavras Reservadas|O que deseja receber|
 |---|---|
-|CHEIO|&d - INTEIRO|
-|QUEBRADO|&f - FLOAT|
-|ABCD|&s - STRING|
+|CHEIO|INTEIRO|
+|QUEBRADO|FLOAT|
+|ABCD|STRING|
 
-**valorVar**: A referencia do que será mostrado.
-|Token |Referente a que|
-|---|---|
-|NUM|Numero Inteiro|
-|FLOAT|Numero Decimal|
-|Id|Alguma variável declarada|
-|Texto|Texto entre " "|
+**Id**: Referente a variavel na qual deseja armazenar o dado entrado.
 
-|**EXEMPLO**:|
+
+|**EXEMPLOS**:|
 |---|
-|CHEIO a = 1;<br>MOSTRA ( CHEIO , a )|
-|MOSTRA ( CHEIO , 1 )|
-|MOSTRA ( QUEBRADO , 1.5 )|
-|MOSTRA ( ABCD , "QUALQUER TEXTO" )|
+|CHEIO a = 0;<br>ENTRA ( CHEIO , a )<br>Variável 'a' recebe um INTEIRO que o usuário entrar.|
+|QUEBRADO a = 0;<br>ENTRA ( QUEBRADO , a )<br>Variável 'a' recebe um FLOAT que o usuário entrar.|
+|ABCD a = " ";<br>ENTRA ( ABCD , a )<br>Variável 'a' recebe um STRING que o usuário entrar.|
 
-**NOTA**: É possível utilizar variável em todos os casos. Como no 1o caso, é necessário a declaração previa da variável com o tipo dela sendo o mesmo tipo no MOSTRA.
