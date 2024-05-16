@@ -1,0 +1,1 @@
+Oq fazer ao baixar o repositorio
