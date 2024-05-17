@@ -4,13 +4,11 @@
 
 **LOOP**: Palavra reservada para iniciar uma estrutura de repetição (FOR).
 
-**Declaração**: Mesma forma de declaração de uma variável mas desta vez sem utilizar o ";" no final. Usando a gramatica:
+[**Declaração**:](https://github.com/EnzoSanchez23/Linguagem-VALE/wiki/4.Documenta%C3%A7%C3%A3o#declara%C3%A7%C3%A3o-de-vari%C3%A1vel) Mesma gramática de declaração de uma variável mas desta vez sem utilizar o ";" no final.
 
-### [Tipo Id = valorVar](https://github.com/EnzoSanchez23/Linguagem-VALE/wiki/4.Documenta%C3%A7%C3%A3o#declara%C3%A7%C3%A3o-de-vari%C3%A1vel)
+[**cond**:]Mesma gramática que a do XESQ(IF).
 
- **cond**: Condição desejada. Tendo a gramática: 
-
-### Id operador valorVar
+**expressap**
 
 |Operadores validos|
 |---|
