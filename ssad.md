@@ -8,19 +8,30 @@
 
 **DELE**: Palavra reservada para iniciar uma estrutura condicional (ELSE).
 
-**cond**: Condição desejada.
-|Palavras Reservadas|O que deseja receber|
-|---|---|
-|CHEIO|INTEIRO|
-|QUEBRADO|FLOAT|
-|ABCD|STRING|
+ **cond**: Condição desejada. Tendo a gramática: 
 
-**Id**: Referente a variavel na qual deseja armazenar o dado entrado.
+### Id operador valorVar
 
-
-|**EXEMPLOS**:|
+|Operadores validos|
 |---|
-|CHEIO a = 0;<br>ENTRA ( CHEIO , a )<br>Variável 'a' recebe um INTEIRO que o usuário entrar.|
-|QUEBRADO a = 0;<br>ENTRA ( QUEBRADO , a )<br>Variável 'a' recebe um FLOAT que o usuário entrar.|
-|ABCD a = " ";<br>ENTRA ( ABCD , a )<br>Variável 'a' recebe um STRING que o usuário entrar.|
+|==|
+|>|
+|>=|
+|<|
+|<=|
+|!=|
 
+**valorVar**: A referencia do que será mostrado.
+|Token |Referente a que|
+|---|---|
+|NUM|Numero Inteiro|
+|FLOAT|Numero Decimal|
+|Id|Alguma variável declarada|
+|Texto|Texto entre " "|
+
+
+|**EXEMPLOS**:| Condição |
+|---|---|
+|XESQ ( a == 2 ) {<br>...<br>}|Exemplo utilizando IF|
+|XESQDELE ( a > 4 ) {<br>...<br>}|Exemplo utilizando ELSE IF|
+|DELE {<br>...<br>}|Exemplo utilizando ELSE|
