@@ -6,7 +6,7 @@
 
 [**Declaração**:](https://github.com/EnzoSanchez23/Linguagem-VALE/wiki/4.Documenta%C3%A7%C3%A3o#declara%C3%A7%C3%A3o-de-vari%C3%A1vel) Mesma gramática de declaração de uma variável mas desta vez sem utilizar o ";" no final.
 
-[**cond**:](https://github.com/EnzoSanchez23/Linguagem-VALE/wiki/4.Documenta%C3%A7%C3%A3o#id-operador-valorvar) Mesma gramática que a do XESQ(IF).
+[**cond**:](https://github.com/EnzoSanchez23/Linguagem-VALE/wiki/4.Documenta%C3%A7%C3%A3o#if--else-if--else) Mesma gramática que a do XESQ(IF).
 
 **expressão**: Define uma expressão aritmética. Usa-se da gramática:
 
