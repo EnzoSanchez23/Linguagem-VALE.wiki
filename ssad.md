@@ -6,7 +6,7 @@
 
 **Declaração**: Mesma forma de declaração de uma variável mas desta vez sem utilizar o ";" no final. Usando a gramatica:
 
-### Tipo Id = [valorVar](https://www.w3schools.com/c/c_operators.php)
+### [Tipo Id = valorVar](https://github.com/EnzoSanchez23/Linguagem-VALE/wiki/4.Documenta%C3%A7%C3%A3o#declara%C3%A7%C3%A3o-de-vari%C3%A1vel)
 
  **cond**: Condição desejada. Tendo a gramática: 
 
