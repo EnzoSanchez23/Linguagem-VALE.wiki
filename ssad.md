@@ -1,10 +1,14 @@
-# SCANF
-Para mostrar algo em VALE+, usa-se desta gramática:
-### ENTRA ( tiposInput , Id)
+# IF / ELSE IF / ELSE
 
-**ENTRA**: Palavra reservada para o executar o comando.
+### XESQ ( cond ) { ... } | XESQDELE ( cond ) { ... } | DELE { ... }
 
-**tiposInput**: Alguma das Palavras reservadas abaixo dependendo do que deseja receber.
+**XESQ**: Palavra reservada para iniciar uma estrutura condicional (IF).
+
+**XESQDELE**: Palavra reservada para iniciar uma estrutura condicional (ELSE-IF).
+
+**DELE**: Palavra reservada para iniciar uma estrutura condicional (ELSE).
+
+**cond**: Condição desejada.
 |Palavras Reservadas|O que deseja receber|
 |---|---|
 |CHEIO|INTEIRO|
