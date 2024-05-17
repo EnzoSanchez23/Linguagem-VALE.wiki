@@ -1,12 +1,12 @@
-# IF / ELSE IF / ELSE
+# FOR
 
-### XESQ ( cond ) { ... } | XESQDELE ( cond ) { ... } | DELE { ... }
+### LOOP ( declaração , cond , expressao ) { ... }
 
-**XESQ**: Palavra reservada para iniciar uma estrutura condicional (IF).
+**LOOP**: Palavra reservada para iniciar uma estrutura de repetição (FOR).
 
-**XESQDELE**: Palavra reservada para iniciar uma estrutura condicional (ELSE-IF).
+**Declaração**: Mesma forma de declaração de uma variável mas desta vez sem utilizar o ";" no final. Usando a gramatica:
 
-**DELE**: Palavra reservada para iniciar uma estrutura condicional (ELSE).
+### Tipo Id = [valorVar](https://www.w3schools.com/c/c_operators.php)
 
  **cond**: Condição desejada. Tendo a gramática: 
 
