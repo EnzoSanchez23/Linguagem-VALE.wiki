@@ -1,12 +1,8 @@
-# IF / ELSE IF / ELSE
+# WHILE
 
-### XESQ ( cond ) { ... } | XESQDELE ( cond ) { ... } | DELE { ... }
+### DURANTE ( cond ) { ... }
 
-**XESQ**: Palavra reservada para iniciar uma estrutura condicional (IF).
-
-**XESQDELE**: Palavra reservada para iniciar uma estrutura condicional (ELSE-IF).
-
-**DELE**: Palavra reservada para iniciar uma estrutura condicional (ELSE).
+**DURANTE**: Palavra reservada para iniciar uma estrutura de repetição (WHILE).
 
  **cond**: Condição desejada. Tendo a gramática: 
 
@@ -27,12 +23,8 @@
 |NUM|Numero Inteiro|
 |FLOAT|Numero Decimal|
 |Id|Alguma variável declarada|
-|Texto|Texto entre " "|
 
 |**EXEMPLOS**:| Condição |
 |---|---|
-|XESQ ( a == 2 ) {<br>...<br>}|Exemplo utilizando IF|
-|XESQDELE ( a > 4.5 ) {<br>...<br>}|Exemplo utilizando ELSE IF|
-|XESQDELE ( a == "QUALQUER TEXTO" ) {<br>...<br>}|Exemplo utilizando ELSE IF|
-|XESQDELE ( a != b ) {<br>...<br>}|Exemplo utilizando ELSE IF|
-|DELE {<br>...<br>}|Exemplo utilizando ELSE|
+|DURANTE ( a < 10 ) {<br>...<br>}|Repetição durante 'a' for menor 10|
+|DURANTE ( a != b ) {<br>...<br>}|Repetição durante 'a' for diferente de 10|
