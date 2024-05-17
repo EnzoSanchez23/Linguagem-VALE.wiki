@@ -1,47 +1,38 @@
-# FOR
+# IF / ELSE IF / ELSE
 
-### LOOP ( declaração , cond , expressao ) { ... }
+### XESQ ( cond ) { ... } | XESQDELE ( cond ) { ... } | DELE { ... }
 
-**LOOP**: Palavra reservada para iniciar uma estrutura de repetição (FOR).
+**XESQ**: Palavra reservada para iniciar uma estrutura condicional (IF).
 
-[**Declaração**:](https://github.com/EnzoSanchez23/Linguagem-VALE/wiki/4.Documenta%C3%A7%C3%A3o#declara%C3%A7%C3%A3o-de-vari%C3%A1vel) Mesma gramática de declaração de uma variável mas desta vez sem utilizar o ";" no final.
+**XESQDELE**: Palavra reservada para iniciar uma estrutura condicional (ELSE-IF).
 
-[**cond**:](https://github.com/EnzoSanchez23/Linguagem-VALE/wiki/4.Documenta%C3%A7%C3%A3o#if--else-if--else) Mesma gramática que a do XESQ(IF).
+**DELE**: Palavra reservada para iniciar uma estrutura condicional (ELSE).
 
-**expressão**: Define uma expressão aritmética. Usa-se da gramática:
+ **cond**: Condição desejada. Tendo a gramática: 
 
-### Id = expMatematica
-**NOTA**: O uso do ";" dentro do laço LOOP não é necessário, porem fora do laço é obrigatório o uso do ";" no final do comando/linha.
+### Id operador valorVar
 
-**expMatematica:** Defini uma expressão podendo ser uma operação entre 2 atributos ou apenas uma atribuição de valor. Usa-se da gramatica:
-### ( valorVar operdador valorVar ) | valorVar
+|Operadores validos|
+|---|
+|==|
+|>|
+|>=|
+|<|
+|<=|
+|!=|
 
-**valorVar**:
+**valorVar**: A referencia do que será mostrado.
 |Token |Referente a que|
 |---|---|
 |NUM|Numero Inteiro|
 |FLOAT|Numero Decimal|
 |Id|Alguma variável declarada|
+|Texto|Texto entre " "|
 
-**operador**:
-|Símbolo|Função|
+|**EXEMPLOS**:| Condição |
 |---|---|
-|+|Soma|
-|-|Subtração|
-|*|Multiplicação|
-|/|Divisão|
-
-**NOTA:** O uso dos "()" é obrigatório para operações aritméticas, não é necessário quando for apenas para atribuição.
-
-|**EXEMPLOS**:|LOOP |
-|---|---|
-|LOOP ( CHEIO a = 0 , a < 10 , a = a + 1 ) {<br>...<br>}|Exemplo onde 'a' vai de 0 ate 9|
-
-
-
-|**EXEMPLOS**|expMatematica|
-|---|---|
-|CHEIO a = 5;<br>CHEIO b = 5;<br>CHEIO soma = 0;<br>soma = ( a + b );|Somando a + b|
-
-
-
+|XESQ ( a == 2 ) {<br>...<br>}|Exemplo utilizando IF|
+|XESQDELE ( a > 4.5 ) {<br>...<br>}|Exemplo utilizando ELSE IF|
+|XESQDELE ( a == "QUALQUER TEXTO" ) {<br>...<br>}|Exemplo utilizando ELSE IF|
+|XESQDELE ( a != b ) {<br>...<br>}|Exemplo utilizando ELSE IF|
+|DELE {<br>...<br>}|Exemplo utilizando ELSE|
