@@ -1,1 +1,1 @@
-Welcome to the Linguagem-VALE wiki!
+Welcome to the Linguagem-VALE+ wiki!
